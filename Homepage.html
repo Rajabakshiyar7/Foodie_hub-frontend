@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Quiz</title>
+    <link rel="stylesheet" href="Style2.css">
+</head>
+<body>
+
+    <div class="quiz">
+
+        <h2>Enter Your Details</h2>
+
+        <form id="register-form">
+
+            <div class="input-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" class="clearing">
+                <span class="error" id="nameError"></span>
+            </div>
+
+            <br>
+
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email"  pattern=".+@gmail\.com" required id="email" class="clearing">
+                <span class="error" id="emailError"></span>
+            </div>
+
+            <br>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" maxlength="10" oninput="onlyNumbers()">
+                <span class="error" id="phoneError"></span>
+            </div>
+
+            <br>
+
+            <button type="button" onclick="validateForm()">
+                Start Quiz
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="script2.js"></script>
+
+</body>
+</html>

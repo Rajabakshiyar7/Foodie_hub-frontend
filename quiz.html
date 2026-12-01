@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>full stack Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz">
+
+    <h1>Begginer Code Quiz </h1>
+
+    <h3 id="questionNumber">Question 1 of 5</h3>
+
+    <!-- Question 1 -->
+    <div id="q1">
+
+        <h2>1. HTML stands for?</h2>
+
+        <label>
+           <input type="radio" id="q1a" name="q1" onclick="enableNext(1)">
+            <span id="q1atext">Home Tool Markup Language</span>
+        </label>
+
+        <label>
+            <input type="radio" id="q1b" name="q1" onclick="enableNext(1)">
+            Hyper Text Markup Language
+        </label>
+
+        <label>
+            <input type="radio" id="q1c" name="q1" onclick="enableNext(1)">
+            <span id="q1ctext">Hyper Transfer Machine Language</span>
+        </label>
+
+        <button id="next1" onclick="nextQuestion()" disabled>Next</button>
+
+    </div>
+
+    <!-- Question 2 -->
+    <div id="q2" style="display:none;">
+
+        <h2>2. CSS is used for?</h2>
+
+        <label>
+           <input type="radio" id="q2a" name="q2" onclick="enableNext(2)">
+            <span id="q2atext">Programming</span>
+        </label>
+
+        <label>
+            <input type="radio" id="q2b" name="q2" onclick="enableNext(2)">
+            Styling
+        </label>
+
+        <label>
+           <input type="radio" id="q2c" name="q2" onclick="enableNext(2)">
+            <span id="q2ctext">Database</span>
+        </label>
+
+        <button onclick="previousQuestion()">Previous</button>
+        <button id="next2" onclick="nextQuestion()" disabled>Next</button>
+
+    </div>
+
+    <!-- Question 3 -->
+    <div id="q3" style="display:none;">
+
+        <h2>3. DOM stands for?</h2>
+
+        <label>
+            <input type="radio" id="q3a" name="q3" onclick="enableNext(3)">
+            <span id="q3atext">Data Operating Machine</span>
+        </label>
+
+        <label>
+              <input type="radio" id="q3b" name="q3" onclick="enableNext(3)">
+            Document Object Model
+        </label>
+
+        <label>
+              <input type="radio" id="q3c" name="q3" onclick="enableNext(3)">
+            <span id="q3ctext">Date Of Module</span>
+        </label>
+
+        <button onclick="previousQuestion()">Previous</button>
+        <button id="next3" onclick="nextQuestion()" disabled>Next</button>on
+
+    </div>
+
+    <!-- Question 4 -->
+    <div id="q4" style="display:none;">
+
+        <h2>4. Which tag is used for a paragraph?</h2>
+
+        <label>
+              <input type="radio" id="q4a" name="q4" onclick="enableNext(4)">
+            <span id="q4atext">p</span>
+        </label>
+
+        <label>
+              <input type="radio" id="q4b" name="q4" onclick="enableNext(4)">
+            <span id="q4btext">b</span>
+        </label>
+
+        <label>
+               <input type="radio" id="q4c" name="q4" onclick="enableNext(4)">
+            <span id="q4ctext">paragraph</span>
+        </label>
+
+        <button onclick="previousQuestion()">Previous</button>
+        <button id="next4" onclick="nextQuestion()" disabled>Next</button>
+
+    </div>
+
+    <!-- Question 5 -->
+    <div id="q5" style="display:none;">
+
+        <h2>5. JavaScript is used for?</h2>
+
+        <label>
+               <input type="radio" id="q5a" name="q5" onclick="enableNext(5)">
+            <span id="q5atext">Styling</span>
+        </label>
+
+        <label>
+             <input type="radio" id="q5b" name="q5" onclick="enableNext(5)">
+            <span id="q5btext">Structure</span>
+        </label>
+
+        <label>
+               <input type="radio" id="q5c" name="q5" onclick="enableNext(5)">
+            Functionality
+        </label>
+
+        <button onclick="previousQuestion()">Previous</button>
+        <button id="submit" onclick="checkQuiz()" disabled>Submit Quiz</button>
+
+    </div>
+
+</div>
+
+<!-- Result Section -->
+
+<div id="resultSection" style="display:none;">
+
+    <h1>Quiz Result</h1>
+
+    <h2>Grade : <span id="grade"></span></h2>
+
+    <p id="message"></p>
+
+    <h3>Correct Answers : <span id="correct">0</span></h3>
+
+    <h3>Wrong Answers : <span id="wrong">0</span></h3>
+
+    <h3>Total Marks : <span id="marks">0</span></h3>
+
+    <h3>Percentage : <span id="percent">0%</span></h3>
+
+    <h3>Performance</h3>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+
+    <br>
+
+    <button onclick="restartQuiz()">Restart Quiz</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
